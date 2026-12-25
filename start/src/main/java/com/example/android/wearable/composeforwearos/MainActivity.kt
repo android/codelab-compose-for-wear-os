@@ -41,8 +41,8 @@ import com.example.android.wearable.composeforwearos.theme.WearAppTheme
  * existing mobile composables and new composables).
  *
  * It also covers more advanced composables like [TransformingLazyColumn] (Wear OS's version of
- * [LazyColumn]) and the Wear OS version of [Scaffold].The codelab explains the advantage of using
- * [TransformingLazyColumn] and  [AppScaffold] and [ScreenScaffold] to simplify
+ * [LazyColumn]) and the Wear OS version of [Scaffold]. The codelab explains the advantage of using
+ * [TransformingLazyColumn], [AppScaffold] and [ScreenScaffold] to simplify
  * code development to align with Wear OS UX guidance.
  *
  * Check out [this link](https://android-developers.googleblog.com/2021/10/compose-for-wear-os-now-in-developer.html)
