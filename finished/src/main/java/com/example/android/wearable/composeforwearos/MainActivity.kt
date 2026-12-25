@@ -45,8 +45,8 @@ import com.google.android.horologist.compose.layout.rememberResponsiveColumnPadd
  * existing mobile composables and new composables).
  *
  * It also covers more advanced composables like [TransformingLazyColumn] (Wear OS's version of
- * [LazyColumn]) and the Wear OS version of [Scaffold].The codelab explains the advantage of using
- * [TransformingLazyColumn] and  [AppScaffold] and [ScreenScaffold] to simplify
+ * [LazyColumn]) and the Wear OS version of [Scaffold]. The codelab explains the advantage of using
+ * [TransformingLazyColumn], [AppScaffold] and [ScreenScaffold] to simplify
  * code development to align with Wear OS UX guidance.
  *
  * Check out [this link](https://android-developers.googleblog.com/2021/10/compose-for-wear-os-now-in-developer.html)
@@ -67,7 +67,7 @@ fun WearApp() {
     WearAppTheme {
         /* *************************** Part 4: Wear OS Scaffold *************************** */
         /*
-         * AppScaffold adds a TimeText by default that can be override by the
+         * AppScaffold adds a TimeText by default that can be overridden by the
          * ScreenScaffold. It ensures that TimeText animates correctly when navigating between
          * screens.
          * */
@@ -81,7 +81,7 @@ fun WearApp() {
              * ScreenScaffold is used in conjunction with AppScaffold and adds a
              * position indicator to the list by default.
              * Use the contentPadding parameter to specify the types of items that appear at the
-             * start and end of the list ensures that the appropriate padding is used.
+             * start and end of the list to ensure that the appropriate padding is used.
              * */
 
             ScreenScaffold(
